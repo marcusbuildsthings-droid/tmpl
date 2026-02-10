@@ -1,0 +1,11 @@
+LICENSE
+README.md
+pyproject.toml
+tmpl_cli/__init__.py
+tmpl_cli/cli.py
+tmpl_cli.egg-info/PKG-INFO
+tmpl_cli.egg-info/SOURCES.txt
+tmpl_cli.egg-info/dependency_links.txt
+tmpl_cli.egg-info/entry_points.txt
+tmpl_cli.egg-info/requires.txt
+tmpl_cli.egg-info/top_level.txt

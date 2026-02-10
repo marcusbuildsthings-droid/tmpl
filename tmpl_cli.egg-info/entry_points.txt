@@ -1,0 +1,2 @@
+[console_scripts]
+tmpl = tmpl_cli.cli:main
